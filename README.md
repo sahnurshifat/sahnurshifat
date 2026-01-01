@@ -3,7 +3,7 @@
 
 Email Me 👉 ✉️ **Sahnurshifat9@gmail.com** For Collaboration/Project or Anything Else. 😊😊
 
-- 🔭 **I’m currently working on:** AN interesting APP 
+- 🔭 **I’m currently working on:** It's 2026, shoving all the failures that i made past few years. 
 - 🌱 **I’m currently learning:** AI/ML
 - 👯 **I’m looking to collaborate on:** currently none
 - 🤔 **I’m looking for help with:** Curently none
